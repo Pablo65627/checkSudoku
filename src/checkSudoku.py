@@ -6,6 +6,7 @@ from .checkNum import checkNum
 from .checkNumerosRango import checkNumerosRango
 from casosTest.casosTestSudoku import *
 
+
 def checkSudoku(sudoku):
 
     return (checkCuadratica(sudoku)
