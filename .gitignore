@@ -1,13 +1,68 @@
 # Entornos virtuales
 venv/
 .venv/
+env/
+ENV/
 
-# Python
+# Archivos compilados de Python
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
 
-# Configuración de VS Code
+# Extensiones compiladas
+*.so
+
+# Distribución y empaquetado
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Logs
+*.log
+
+# Cobertura y testing
+.coverage
+.coverage.*
+.cache/
+.pytest_cache/
+htmlcov/
+.tox/
+.nox/
+
+# Type checkers
+.mypy_cache/
+.pyre/
+.pytype/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# VS Code
 .vscode/
 
-# Archivos del sistema
+# PyCharm
+.idea/
+
+# Archivos de sistema
 .DS_Store
+Thumbs.db
+
+# Variables de entorno
+.env
+.env.*
+
+# Archivos temporales
+*.tmp
+*.temp
+__pycache__/
