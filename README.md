@@ -38,15 +38,12 @@ checkFila.py	Comprueba las filas.
 checkNum.py	Comprueba que no haya números repetidos.
 checkNumerosRango.py	Comprueba que los números estén entre 1 y 9.
 🚀 Instalación
-
-Clonar el repositorio:
-
+Clonar el repositorio
 bash
 git clone URL_DEL_REPOSITORIO
 cd checksudoku
 
-
-Crear un entorno virtual:
+Crear un entorno virtual
 
 Linux:
 
@@ -54,8 +51,6 @@ bash
 python3 -m venv venv
 source venv/bin/activate
 
-
-Ejecutar las pruebas:
-
+Ejecutar las pruebas
 bash
 python3 -m unittest discover -s casosTest -v
